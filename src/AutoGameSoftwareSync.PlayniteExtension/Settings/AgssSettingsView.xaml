@@ -26,7 +26,7 @@
         <TextBlock Text="status.json path (empty = automatic detection; the list is only written next to an existing status.json)" TextWrapping="Wrap" Margin="0,0,0,4" />
         <TextBox Text="{Binding Settings.StatusPath, UpdateSourceTrigger=PropertyChanged}" Margin="0,0,0,12" />
         <TextBlock>
-            <Hyperlink NavigateUri="https://ko-fi.com/autogamesoftwaresave">Support AutoGameSoftwareSync on Ko-fi</Hyperlink>
+            <Hyperlink NavigateUri="https://ko-fi.com/catconsult">Support AutoGameSoftwareSync on Ko-fi</Hyperlink>
         </TextBlock>
     </StackPanel>
 </UserControl>

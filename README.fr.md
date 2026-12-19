@@ -69,7 +69,7 @@ Désinstaller laisse `playnite-library.json` et les genres de repli en place (Pl
 
 ## À propos
 
-Projet « vibecodé » : l'extension a été testée à la main dans Playnite 10 avec les thèmes ci-dessus, et accompagnée d'une suite de tests automatiques. Elle est gratuite ; si elle te sert, tu peux soutenir le projet sur [Ko-fi](https://ko-fi.com/autogamesoftwaresave).
+Projet « vibecodé » : l'extension a été testée à la main dans Playnite 10 avec les thèmes ci-dessus, et accompagnée d'une suite de tests automatiques. Elle est gratuite ; si elle te sert, tu peux soutenir le projet sur [Ko-fi](https://ko-fi.com/catconsult).
 
 Questions, aide et nouveautés : rejoins le [Discord](https://discord.gg/W8YXUJAK4e).
 

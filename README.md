@@ -74,7 +74,7 @@ Uninstalling leaves `playnite-library.json` and fallback genres in place (Playni
 
 ## About
 
-Made with vibe coding: the extension was tested by hand in Playnite 10 with the themes above, and comes with an automated test suite. It is free; if it is useful to you, you can support the project on [Ko-fi](https://ko-fi.com/autogamesoftwaresave).
+Made with vibe coding: the extension was tested by hand in Playnite 10 with the themes above, and comes with an automated test suite. It is free; if it is useful to you, you can support the project on [Ko-fi](https://ko-fi.com/catconsult).
 
 Questions, help and news: join the [Discord](https://discord.gg/W8YXUJAK4e).
 
