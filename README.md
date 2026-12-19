@@ -62,7 +62,7 @@ One entry per installed game: Playnite id, name, source (Steam, GOG...), library
 
 ## Installation
 
-1. Download `AutoGameSoftwareSync_Playnite_Plugin_1_2_0.pext` from the [latest release](https://github.com/Epikou/AutoGameSoftwareSync-Playnite/releases/latest).
+1. Download `AutoGameSoftwareSync_Playnite_Plugin_1_2_1.pext` from the [latest release](https://github.com/Epikou/AutoGameSoftwareSync-Playnite/releases/latest).
 2. Double-click it (or drag it onto Playnite) and confirm the installation. Restart Playnite when asked.
 3. That's all: the AGSS data folder, the active theme and the language are detected automatically, and the display follows `status.json` live.
 
